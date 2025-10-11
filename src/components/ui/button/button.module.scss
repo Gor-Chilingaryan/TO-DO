@@ -1,0 +1,9 @@
+    /* Общие стили для всех кнопок */
+    button {
+        border: none;
+        cursor: pointer;
+        font-size: 14px;
+        padding: 8px 16px;
+        border-radius: 20px;
+        transition: background-color 0.2s ease;
+    }

@@ -1,0 +1,67 @@
+/* Контейнер всего DoneSection */
+.done_container {
+  max-width: 600px;        // Ограничиваем ширину
+  margin: 20px auto;       // Центрируем по горизонтали
+  padding: 0 10px;         // Немного отступа по бокам
+}
+
+/* Контейнер карточек */
+.cont {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;               // Расстояние между карточками
+}
+
+/* Каждая карточка задачи */
+.done {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background: rgba(0, 0, 0, 0.2);
+  border: 2px solid rgb(49, 93, 49);
+  border-radius: 8px;
+  padding: 10px 15px;
+  color: #fff;
+}
+
+/* Контент внутри карточки (текст и время) */
+.doneContent {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;  // Расстояние между текстом и временем
+}
+
+/* Текст задачи */
+.doneText {
+  font-size: 18px;
+}
+
+/* Время добавления и выполнения */
+.timeAdded,
+.timeDone {
+  font-size: 12px;
+  color: #ccc;
+}
+
+/* Кнопка удаления */
+.doneButtons {
+  display: flex;
+  align-items: flex-start;
+
+  .btn_cancel {
+    background-color: #7c1313;
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+
+    &:hover {
+      background-color: rgb(69, 0, 0);
+    }
+
+    &:active {
+      background-color: #5c0000;
+    }
+  }
+}

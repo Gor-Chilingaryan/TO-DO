@@ -1,0 +1,23 @@
+ /* Блок ввода */
+ .inputWithButton {
+     display: flex;
+     gap: 10px;
+
+
+
+     /* "Да" */
+     .btn_submit {
+         background-color: green;
+         color: #fff;
+
+         &:hover {
+             background-color: darkgreen;
+         }
+
+         &:active {
+             background-color: #003d00;
+         }
+     }
+
+
+ }

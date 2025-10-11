@@ -1,0 +1,40 @@
+.header {
+    display: flex;
+    justify-content: center;
+
+}
+
+.time {
+    color: #868686;
+    position: absolute;
+    top: 20px;
+    right: 25%;
+}
+
+.title {
+    color: white;
+    margin-bottom: 55px;
+}
+
+.navigate {
+    display: flex;
+    position: absolute;
+    right: 30%;
+    top: 35px;
+    a {
+        color: white;
+        text-decoration: none;
+        padding: 5px;
+        border-radius: 50%;
+
+        &:hover {
+            background-color: rgb(27, 101, 133);
+            color: rgb(15, 30, 66);
+        }
+
+        &:active {
+            background-color: black;
+            color: white;
+        }
+    }
+}

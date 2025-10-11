@@ -1,0 +1,75 @@
+  /* Список задач */
+  .tasks_container {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+
+      .task {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+
+          span {
+              position: relative;
+              flex: 1;
+              font-size: 18px;
+              margin: 0;
+              padding: 10px 10px 10px 10px;
+              border: 2px solid rgb(49, 93, 49);
+              border-radius: 6px;
+              color: #fff;
+              background: rgba(0, 0, 0, 0.2);
+
+              p {
+                  position: absolute; // Позиционируем по верхнему правому углу
+                  top: 5px;
+                  right: 5px;
+                  margin: 0;
+                  font-size: 12px;
+                  color: #ccc;
+              }
+
+          }
+
+          .taskButtons {
+              display: flex;
+              gap: 8px;
+
+              button {
+                  padding: 6px 12px;
+                  border-radius: 8px;
+                  border: none;
+                  cursor: pointer;
+              }
+
+              .btn_done {
+                  background-color: #035103;
+                  color: #fff;
+
+                  &:hover {
+                      background-color: rgb(5, 67, 5);
+                  }
+
+                  &:active {
+                      background-color: #003d00;
+                  }
+              }
+
+              /* "Нет" */
+              .btn_cancel {
+                  background-color: #7c1313;
+                  color: #fff;
+
+                  &:hover {
+                      background-color: rgb(69, 0, 0);
+                  }
+
+                  &:active {
+                      background-color: #5c0000;
+                  }
+              }
+
+          }
+      }
+  }

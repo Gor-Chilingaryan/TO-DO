@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react'
-import { ToDoSection } from './components/toDo/ToDoSection'
-import { DoneSection } from './components/done/DoneSection'
+import { ToDoSection } from './components/todo-section/ToDoSection'
+import { DoneSection } from './components/done-section/DoneSection'
 import { Header } from './components/ui/header/Header'
 
 export function App() {
@@ -9,19 +9,25 @@ export function App() {
     if (saved) {
       return JSON.parse(saved).map(task => ({
         ...task,
-        createAt: new Date(task.createAt), // восстанавливаем объект Date
+        createAt: new Date(task.createAt),
         doneAt: task.doneAt ? new Date(task.doneAt) : null,
       }))
     }
     return []
   })
 
-  const [activeSection, setActiveSection] = useState('todo')
+  const [activeSection, setActiveSection] = useState(() => {
+    return localStorage.getItem('activeSection') || 'todo'
+  })
 
   useEffect(() => {
     localStorage.setItem('tasks', JSON.stringify(tasks))
   }, [tasks])
 
+  useEffect(() => {
+    localStorage.setItem('activeSection', activeSection)
+  }, [activeSection])
+  
   const addTasks = newTasks => {
     setTasks([
       ...tasks,

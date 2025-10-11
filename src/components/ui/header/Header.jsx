@@ -23,21 +23,9 @@ export function Header({ children, section, showDoneButton, onChangeSection }) {
           className={style.navigate}
           onClick={() => onChangeSection(section === 'done' ? 'todo' : 'done')}
         >
-          {section === 'done' ? ' Back to ➡️ To Do' : 'Go to ➡️  Done'}
+          {section === 'done' ? ' Back to The Tasks ' : 'Go to the Done'}
         </Button>
       )}
     </header>
   )
-}
-
-{
-  /* <div className={style.navigate}>
-        <p>
-          {' '}
-          Go to ➡️{' '}
-          <a href={'../done/DoneSection.jsx' && '../toDo/ToDoSection.jsx'}>
-            {'Done List ' && 'To Do'}
-          </a>
-        </p>
-      </div> */
 }

@@ -26,10 +26,8 @@ export const DoneSection = ({ tasks, setTasks, onChangeSection }) => {
             return (
               <div className={style.done} key={task.id}>
                 <div className={style.doneContent}>
-                  {/* Текст задачи */}
                   <span className={style.doneText}>{task.text}</span>
 
-                  {/* Время добавления */}
                   {task.createAt && (
                     <span className={style.timeAdded}>
                       Added at:{' '}
@@ -40,7 +38,6 @@ export const DoneSection = ({ tasks, setTasks, onChangeSection }) => {
                     </span>
                   )}
 
-                  {/* Время выполнения */}
                   {task.doneAt && (
                     <span className={style.timeDone}>
                       Done at:{' '}

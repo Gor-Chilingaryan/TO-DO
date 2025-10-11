@@ -1,11 +1,7 @@
- /* Блок ввода */
- .inputWithButton {
+.inputWithButton {
      display: flex;
      gap: 10px;
 
-
-
-     /* "Да" */
      .btn_submit {
          background-color: green;
          color: #fff;
@@ -18,6 +14,7 @@
              background-color: #003d00;
          }
      }
-
-
+ }
+ .error{
+    color: red;
  }
